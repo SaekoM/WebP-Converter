@@ -361,3 +361,8 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Bundled FFmpeg binaries (downloaded separately, not committed)
+ffmpeg.exe
+ffprobe.exe
+ffplay.exe
